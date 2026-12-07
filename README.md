@@ -28,7 +28,7 @@ Note: these are associations in the data, not proven causes.
 
 ## Filtered views
 Overtime = Yes: ![Overtime](2-Overtime.png)
-Sales Representative: ![Sales Rep](3-Sales Representative.png)
+Sales Representative: ![Sales Rep](3-Sales_Representative.png)
 (The Key Insights box describes the full dataset and does not change with filters.)
 
 ## Tools and methods
